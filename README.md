@@ -15,11 +15,11 @@ It made the list...(^-^) [id: 1]
 [1] Record, [2] Search, [q] Quit(Exit)
 > 2
 Search (leave blank for All_list):
-1 kagri ka012c@example.net hello :)
+ID:   1 | NAME:kagri | EMAIL:ka012c@example.net | MEMO:hello :)
 [1] Record, [2] Search, [q] Quit(Exit)
 > 2
 Search (leave blank for All_list): k
-1 kagri ka012c@example.net hello :)
+ID:   1 | NAME:kagri | EMAIL:ka012c@example.net | MEMO:hello :)
 [1] Record, [2] Search, [q] Quit(Exit)
 > q
 Bye.

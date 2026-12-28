@@ -93,7 +93,7 @@ func searchUsers(db *sql.DB) error {
 		if err := rows.Scan(&id, &name, &email, &memo); err != nil {
 			return err
 		}
-		fmt.Printf("%4d  %s  %s  %s\n", id, name, email, memo)
+		fmt.Printf("ID:%4d | NAME:%s | EMAIL:%s | MEMO:%s\n", id, name, email, memo)
 		found = true
 	}
 	if !found {
